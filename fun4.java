@@ -2,7 +2,7 @@
 //given two intege n and r, find nCr, nCr=n!/r!(n-r)!.
 import java.util.Scanner;
 class fun4 {
-    public static int ncr(int n, int r) {
+    public static long ncr(int n, int r) {
         int copy1 = n;
         int copy2 = r;
         int mul1 = 1;
