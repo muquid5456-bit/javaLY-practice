@@ -2,15 +2,15 @@
 //given two intege n and r, find nCr, nCr=n!/r!(n-r)!.
 import java.util.Scanner;
 class fun4 {
-    public static long ncr(int n, int r) {
-        int copy1 = n;
-        int copy2 = r;
-        int mul1 = 1;
-        int mul2 = 1;
-        int minus = copy1 - copy2;
-        int mul3 = 1;
-        int ans1 = 0;
-        int ans2 = 0;
+    public static long ncr(long n, long r) {
+        long copy1 = n;
+        long copy2 = r;
+        long mul1 = 1;
+        long mul2 = 1;
+        long minus = copy1 - copy2;
+        long mul3 = 1;
+        long ans1 = 0;
+        long ans2 = 0;
         for (int i = 1; i <= copy1; i++) {
             mul1 = mul1 * i;
         }
@@ -27,8 +27,8 @@ class fun4 {
     }
     public static void main(String arg[]) {
         Scanner Scanner = new Scanner(System.in);
-        int n = Scanner.nextInt();
-        int r = Scanner.nextInt();
+        long n = Scanner.nextLong();
+        long r = Scanner.nextLong();
         ncr(n, r);
     }
 }
