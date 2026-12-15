@@ -1,0 +1,20 @@
+//program to print the given pattern
+import java.util.Scanner;
+class nl1
+{
+    public static void main(String args[])
+    {
+        Scanner Scanner=new Scanner(System.in);
+int user=Scanner.nextInt();
+for(int i=user;i>=1;i--)
+{
+    for(int j=1;j<=i;j++)
+    {
+        System.out.print(j);
+    }
+    System.out.println();
+    user=user-1;
+}
+       // Scanner.cosle();
+    }
+}
