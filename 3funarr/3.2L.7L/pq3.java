@@ -12,7 +12,7 @@ class pq3
         for(int j=0;j<user;j++)
         {
            // arr[i]=arr[i];
-            System.out.println(arr[i]);
+            System.out.println(arr[j]);
         }
     }
 }
