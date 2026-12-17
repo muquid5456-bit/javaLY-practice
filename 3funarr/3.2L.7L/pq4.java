@@ -3,6 +3,8 @@ class pq4
 {
     public static void func(int a,int arr[])
     {
+        int n=arr.length;
+        System.out.println(arr.length);
         a=2000;
         arr[0]=1000;
        // arr[2]=arr[2]+3;
