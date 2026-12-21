@@ -20,4 +20,5 @@ class pq8
         }
     }
     }
+    sc.close();
 }

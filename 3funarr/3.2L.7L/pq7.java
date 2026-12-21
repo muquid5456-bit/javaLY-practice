@@ -26,4 +26,5 @@ class pq7
         }
         sorted(user,arr);
     }
+    sc.close();
 }

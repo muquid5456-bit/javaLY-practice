@@ -37,4 +37,5 @@ class pq6
         int min=arr[0];
         num(user,arr,max,min);
     }
+    sc.close();
 }
