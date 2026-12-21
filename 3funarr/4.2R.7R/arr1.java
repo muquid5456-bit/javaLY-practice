@@ -32,5 +32,6 @@ System.out.println(arr2[j]=value);
             System.out.println(arr2[j]=arr[j-1]);
          }
     }
+    sc.close();
 }
 }
